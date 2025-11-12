@@ -30,3 +30,12 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Virtual Environment
+frontend-streamlit/.venv/
+frontend-streamlit/venv/
+.env
+__pycache__/
+*.pyc
+
+
